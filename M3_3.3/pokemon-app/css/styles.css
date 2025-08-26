@@ -1,0 +1,75 @@
+/* Variables */
+:root {
+    --electric: #f8d030;
+    --fire: #f08030;
+    --water: #6890f0;
+    --grass: #78c850;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 1rem;
+    background-color: #e63946;
+    color: white;
+}
+
+.header__title {
+    margin: 0;
+}
+
+/* Contenedor Principal */
+.main {
+    padding: 2rem;
+}
+
+/* Tarjetas de Pokémon */
+.pokemon-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.pokemon-card {
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    background-color: #f1faee;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.pokemon-card__image {
+    width: 120px;
+    height: 120px;
+}
+
+.pokemon-card__name {
+    color: #1d3557;
+    font-size: 1.5rem;
+}
+
+.pokemon-card__type {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    margin: 0.25rem;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+/* Colores según tipo */
+.pokemon-card__type--electric {
+    background-color: var(--electric);
+}
+
+.pokemon-card__type--fire {
+    background-color: var(--fire);
+}
+
+.pokemon-card__type--water {
+    background-color: var(--water);
+}
+
+.pokemon-card__type--grass {
+    background-color: var(--grass);
+}

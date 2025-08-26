@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Estado de Lectura</title>
+</head>
+<body>
+  <h1>Estado de Lectura de la Biblioteca</h1>
+  <ul id="lista-libros"></ul>
+
+  <script>
+    var biblioteca = [
+      {
+        autor: 'Bill Gates',
+        titulo: 'The Road Ahead',
+        estadoLectura: true
+      },
+      {
+        autor: 'Steve Jobs',
+        titulo: 'Walter Isaacson',
+        estadoLectura: true
+      },
+      {
+        autor: 'Suzanne Collins',
+        titulo: 'Mockingjay: The Final Book of The Hunger Games',
+        estadoLectura: false
+      }
+    ];
+
+    const lista = document.getElementById("lista-libros");
+
+    biblioteca.forEach(libro => {
+      const item = document.createElement("li");
+      if (libro.estadoLectura) {
+        item.textContent = `Ya leíste "${libro.titulo}" de ${libro.autor}.`;
+      } else {
+        item.textContent = `Aún no has leído "${libro.titulo}" de ${libro.autor}.`;
+      }
+      lista.appendChild(item);
+    });
+  </script>
+</body>
+</html>

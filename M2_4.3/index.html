@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Clasificación del Concurso</title>
+</head>
+<body>
+  <h1>Consola de clasificación</h1>
+  <p>Abre la consola del navegador para ver los resultados (Ctrl + Shift + I)</p>
+
+  <script>
+    // 1. Declarar el array de participantes
+    let participantes = ["Elena", "Carlos", "Javier", "Laura", "Miguel", "Patricia"];
+
+    // 2. Mostrar la clasificación actual
+    console.log("Clasificación actual:", participantes);
+
+    // 4. Laura supera a Javier
+    let indexLaura = participantes.indexOf("Laura");
+    let indexJavier = participantes.indexOf("Javier");
+    [participantes[indexLaura], participantes[indexJavier]] = [participantes[indexJavier], participantes[indexLaura]];
+
+    // 5. Patricia es descalificada
+    let indexPatricia = participantes.indexOf("Patricia");
+    participantes.splice(indexPatricia, 1);
+
+    // 6. Se incorporan Raúl y Sofía detrás de Elena y antes de Carlos
+    let indexCarlos = participantes.indexOf("Carlos");
+    participantes.splice(indexCarlos, 0, "Raúl", "Sofía");
+
+    // 7. Carmen toma la posición principal (inicio del array)
+    participantes.unshift("Carmen");
+
+    // 8. Mostrar la clasificación actualizada
+    console.log("Clasificación actualizada:", participantes);
+  </script>
+</body>
+</html>
