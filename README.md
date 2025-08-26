@@ -35,4 +35,4 @@ Repositorio creado por Miguel Adrian Ortega Herrera como parte del **Caso Práct
 
 ---
 
-<!-- Aquí agrega tu frase favorita en el paso 6 -->
+“Las cicatrices son como los tatuajes con mejores historias.” 
